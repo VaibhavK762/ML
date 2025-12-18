@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+env/
+
+# Python cache
+_pycache_/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models
+data/
+models/
